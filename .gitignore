@@ -17,3 +17,4 @@ backend/*.db
 backend/*.db-*
 backend/data/*.wal
 backend/data/*.shm
+backend/data/mlgutdb.db
